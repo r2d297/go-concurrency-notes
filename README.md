@@ -47,6 +47,19 @@ go-concurrency-notes/
 │   ├── task-scheduler/     # Task Scheduler
 │   └── data-processor/     # Real-time Data Processor
 │
+├── 06-go-fundamentals/     # Go Fundamentals (Interview)
+│   ├── slice-internals.md  # Slice Internals
+│   ├── map-internals.md    # Map Internals
+│   ├── interface-internals.md # Interface Internals
+│   ├── defer-panic-recover.md # Defer/Panic/Recover
+│   ├── gc-and-memory.md    # GC & Memory Management
+│   ├── struct-and-method.md   # Struct & Methods
+│   ├── string-rune-byte.md   # String/Rune/Byte
+│   ├── error-handling.md   # Error Handling
+│   ├── init-and-execution-order.md # Init & Execution Order
+│   ├── generics.md         # Generics (Go 1.18+)
+│   └── common-interview-qa.md # Common Interview Q&A
+│
 └── docs/                   # Documentation
     ├── concepts.md         # Core Concepts Summary
     ├── pitfalls.md         # Common Pitfalls
@@ -59,6 +72,7 @@ go-concurrency-notes/
 ✅ **02-patterns** (100%) - Concurrency patterns
 ✅ **03-sync-primitives** (20%) - Spinlock completed
 ✅ **docs** (100%) - Core documentation
+✅ **06-go-fundamentals** (100%) - Go fundamentals & interview topics
 ⏳ **04-advanced** (0%) - To be created
 ⏳ **05-real-world** (0%) - To be created
 
@@ -275,6 +289,7 @@ Contributions welcome! If you want to add new examples or improve existing conte
 - [x] Complete spinlock implementation
 - [x] Basic chapter example code
 - [x] Concurrency pattern example code
+- [x] Go fundamentals interview topics
 - [ ] Other sync primitive examples
 - [ ] Advanced topic implementation
 - [ ] Real-world projects
@@ -297,5 +312,6 @@ Thanks to all developers and authors who have contributed to Go concurrency prog
 - [Common Pitfalls](docs/pitfalls.md)
 - [Best Practices](docs/best-practices.md)
 - [Spinlock Deep Dive](03-sync-primitives/spinlock/README.md)
+- [Go Fundamentals & Interview](06-go-fundamentals/README.md)
 
 **Start your Go concurrency programming journey!** 🚀
